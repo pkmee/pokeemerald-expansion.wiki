@@ -41,7 +41,7 @@ Provide clear, step-by-step instructions for another developer to verify your wo
 |   |   |
 |   |   |
 
-### 7. Known Issues / Future Work
+### 6. Known Issues / Future Work
 
 * xxx.
 * xxx.
