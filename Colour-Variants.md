@@ -1,5 +1,3 @@
-## Feature: [Name]
-
 **Branch:** `feature/colour-variants`
 
 ---
