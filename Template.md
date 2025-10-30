@@ -2,10 +2,6 @@
 
 **Branch:** `feature/your-branch-name`
 
-**Author:** @YourUsername
-
-**Status:** [e.g., Work in Progress (WIP), Ready for Review, Ready to Merge]
-
 ---
 
 ### 1. Summary
